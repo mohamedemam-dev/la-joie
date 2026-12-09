@@ -10,7 +10,7 @@
 ![Vercel](https://img.shields.io/badge/Deployed-Vercel-000000?logo=vercel)
 
 ---
-#showcase
+-showcase
 [Open the web experience](https://la-joie-eg.vercel.app)
 
 ## Overview
@@ -82,6 +82,13 @@ Each wedding collection features an independent visual system, typography pairin
 - [RSVP and Guest Access Architecture](docs/architecture/RSVP_GUEST_ACCESS_ARCHITECTURE.md)
 
 ---
+## Product and source
+
+- **Web experience:** [hr-emora.vercel.app](https://la-joie-eg.vercel.app)
+- **Product:** la joie - wedding invitation with rsvp and automated chapters
+- **Built by:** Mohamed Ahmed Emam — Full-stack development with Next.js, TypeScript, Supabase, Tailwind CSS,  and PostgreSQL
+
+For a showcase review or a guided product walkthrough, contact the maintainer. Access to the commercial source repository and production administration is restricted.
 
 ## Local Development
 
